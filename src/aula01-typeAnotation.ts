@@ -15,8 +15,8 @@ let adulto: boolean = true;
 let simbolo: symbol = Symbol('qualquer simbolo');
 
 //tipos arrays
-let arrayDeString: Array<string> = ['oi', 'casa', 'comigo'];
-let arrayStringDiferente: String[] = ['por', 'favor'];
+let arrayDeString: Array<string> = ['oi', 'tudo', 'bem?'];
+let arrayStringDiferente: String[] = ['Por', 'favor'];
 let arrayDeNumber: Array<number> = [1, 2, 3];
 let arrayNumberDiferente: Number[] = [1, 2, 3];
 
