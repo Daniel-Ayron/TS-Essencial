@@ -1,6 +1,6 @@
 # TS-Essencial 🟦
 
-Repositório dedicado ao estudo aprofundado de **TypeScript**, focado na transição do JavaScript para uma tipagem estática rigorosa e Programação Orientada a Objetos (POO). Os exercícios seguem a estrutura do curso de JavaScript e TypeScript do Luiz Otávio Miranda.
+Repositório dedicado ao estudo aprofundado de **TypeScript**, focado na transição do JavaScript para uma tipagem estática rigorosa e Programação Orientada a Objetos (POO). Os exercícios seguem a estrutura da seção bônus do curso de React JS 19 e Next.js 15, de Luiz Otávio Miranda.
 
 ---
 
